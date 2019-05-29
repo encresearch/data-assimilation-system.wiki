@@ -1,0 +1,1 @@
+System Architecture image and text!
