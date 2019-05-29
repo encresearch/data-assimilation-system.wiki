@@ -62,6 +62,7 @@ Change the Panel Title by going to the configuration symbol on the left menu:
 ![Grafana Data Sources](https://github.com/encresearch/data-assimilation-system/blob/master/docs/img/grafana-user-manual/create_dashboard5.png)
 
 **Save Changes**
+
 This can be done by simply pressing Ctrl+S or by clicking on the *Floppy Disk* symbol on the top-right corner of the panel.
 ![Grafana Data Sources](https://github.com/encresearch/data-assimilation-system/blob/master/docs/img/grafana-user-manual/create_dashboard6.png)
 
